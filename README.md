@@ -741,3 +741,6 @@ MIT
 
 <!-- handsoff-issue-478 -->
 - #478: Add tests for lowering max_certificates below the number already issued
+
+<!-- handsoff-issue-483 -->
+- #483: Add tests for withdraw_earnings rejecting zero and negative amounts
