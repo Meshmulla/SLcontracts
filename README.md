@@ -735,3 +735,6 @@ MIT
 
 <!-- handsoff-issue-387 -->
 - #387: Add tests for get_course returning None for a never-registered course_id
+
+<!-- handsoff-issue-476 -->
+- #476: Add tests for set_max_certificates with a zero issuance limit
