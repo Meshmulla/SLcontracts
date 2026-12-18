@@ -738,3 +738,6 @@ MIT
 
 <!-- handsoff-issue-476 -->
 - #476: Add tests for set_max_certificates with a zero issuance limit
+
+<!-- handsoff-issue-478 -->
+- #478: Add tests for lowering max_certificates below the number already issued
