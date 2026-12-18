@@ -732,3 +732,6 @@ MIT
 
 <!-- handsoff-issue-146 -->
 - #146: Add invariant tests for accounting and multi-sig safety
+
+<!-- handsoff-issue-387 -->
+- #387: Add tests for get_course returning None for a never-registered course_id
